@@ -1,0 +1,6 @@
+{
+  "name": "Khám phá hình lăng trụ đứng",
+  "description": "Hỗ trợ giáo viên Toán lớp 6 trình chiếu giảng dạy cấu tạo, đặc điểm và cách khai triển của hình lăng trụ đứng tam giác và tứ giác.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
